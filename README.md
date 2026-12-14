@@ -298,3 +298,12 @@ Retake mode is not "potent" enough. I am in the process of completely overhaulin
 Feel free to suggest improvements, and if you run into any bugs let me know!
 
 For those asking, I mainly used gemini to create these nodes.
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)

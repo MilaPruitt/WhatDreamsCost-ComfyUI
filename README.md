@@ -314,3 +314,10 @@ Content is for learning reference only.
 Information may become outdated.
 ## 💬 Correction
 If you find mistakes, submit PR to fix.
+
+
+## ⚙️ Workflow
+Test flow in staging environment first.
+Backup your flow definitions.
+## 📄 License
+Apache-2.0
